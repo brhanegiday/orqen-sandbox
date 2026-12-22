@@ -12,7 +12,7 @@ test('the home page links to the settings page', () => {
 test('settings shows the workspace and marks its navigation link', () => {
   const page = renderPage('/settings');
   assert.equal(page.status, 200);
-  assert.match(page.body, /<h1>Settings<\/h1>/);
+  assert.match(page.body, /<h1>Workspace settings<\/h1>/);
   assert.match(page.body, /href="\/settings" aria-current="page"/);
   assert.match(page.body, /<dt>Name<\/dt><dd>Sandbox<\/dd>/);
 });
