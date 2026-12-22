@@ -7,7 +7,7 @@ const pages = new Map([
   [
     '/settings',
     {
-      title: 'Settings',
+      title: 'Workspace settings',
       content: '<h2>Workspace</h2><dl><dt>Name</dt><dd>Sandbox</dd></dl>',
     },
   ],
