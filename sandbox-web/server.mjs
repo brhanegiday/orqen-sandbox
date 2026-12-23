@@ -8,7 +8,7 @@ const pages = new Map([
     '/settings',
     {
       title: 'Settings',
-      content: '<h2>Workspace</h2><dl><dt>Name</dt><dd>Sandbox</dd></dl>',
+      content: '<h2>Workspace</h2><dl><dt>Name</dt><dd>Sandbox</dd><dt>Time zone</dt><dd>UTC</dd></dl>',
     },
   ],
 ]);
